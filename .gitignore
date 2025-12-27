@@ -1,0 +1,17 @@
+# Ignore Virtual Environment
+.venv/
+venv/
+env/
+
+# Ignore Editor Settings
+.vscode/
+.idea/
+*.swp
+
+# Ignore Compiled Python Files (Junk)
+__pycache__/
+*.pyc
+*.pyo
+
+# Ignore Mac System Files
+.DS_Store
